@@ -1,0 +1,118 @@
+{
+  "case": "coins",
+  "title": "Coins",
+  "round": 1,
+  "pipeline_revision": "v11",
+  "source": {
+    "sha256": "60d5dd84c99fd2daddf0302fb8b16db845a2e61418b4df9d7fbf83e80f4ed191"
+  },
+  "simulation_replay": {
+    "path": "genesis.mp4",
+    "sha256": "a3453d9a6264b3d8d3b5ec114fbdb051c95cfc2f0438b311f3136c5f4607b851"
+  },
+  "model_profile": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "service_tier": "ultrafast"
+  },
+  "score": 80.7396,
+  "max_score": 100,
+  "unknown_credit": {
+    "strictly_below": 10,
+    "status": "passed",
+    "total_unknown_credit": 3.365385,
+    "visual_unknown_credit": 2.75,
+    "physical_unknown_credit": 0.615385
+  },
+  "visual": {
+    "status": "incomplete",
+    "score": 45.5686,
+    "max_score": 55,
+    "scored_round": 1,
+    "score_breakdown": {
+      "appearance": {
+        "score": 8.6,
+        "max_score": 10,
+        "deduction": 1.4,
+        "unknown_credit": 1.4
+      },
+      "object_correctness": {
+        "score": 28.85,
+        "max_score": 30,
+        "deduction": 1.15,
+        "unknown_credit": 1.35,
+        "lowest_objects": {
+          "coin_large": 28.2,
+          "coin_small": 29.5
+        }
+      },
+      "layout": {
+        "score": 8.118557,
+        "max_score": 15,
+        "deduction": 6.8814,
+        "unknown_credit": 0,
+        "mask_iou": 0.5412,
+        "deduction_basis": "15 × (1 − foreground-mask IoU)"
+      }
+    },
+    "unknown_credit": 2.75,
+    "review_pending": false
+  },
+  "physics": {
+    "status": "scored",
+    "score": 35.171,
+    "max_score": 45,
+    "scored_round": 1,
+    "evidence_complete": false,
+    "score_breakdown": {
+      "collision_mesh": {
+        "label": "碰撞网格",
+        "known_score": 12.498392,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.001608,
+        "score": 12.498392
+      },
+      "penetration_contact": {
+        "label": "穿模与接触",
+        "known_score": 2.916667,
+        "unknown_credit": 0.0,
+        "known_deduction": 3.333333,
+        "score": 2.916667
+      },
+      "joints_parameters": {
+        "label": "关节与物理参数",
+        "known_score": 6.25,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.0,
+        "score": 6.25
+      },
+      "reproduction": {
+        "label": "复现",
+        "known_score": 12.891026,
+        "unknown_credit": 0.615385,
+        "known_deduction": 6.49359,
+        "score": 13.50641
+      }
+    },
+    "known_score": 34.556085,
+    "unknown_credit": 0.615385,
+    "known_deduction": 9.828531,
+    "unknown_evidence_origins": {
+      "reviewer_reported_view_limit": 0.615385
+    },
+    "object_score": 21.665,
+    "reproduction_score": 13.506,
+    "reproduction_status": "failure",
+    "source_match": "mismatch"
+  },
+  "object_unknown_breakdown": {
+    "direct_stage_credit": 1.35,
+    "direct_correspondence_credit": 0.0,
+    "unlocked_known_stage_points": 0.0,
+    "lowest_object_selection_effect": 0.0,
+    "uncredited_lowest_object_ids": [
+      "coin_large",
+      "coin_small"
+    ]
+  }
+}

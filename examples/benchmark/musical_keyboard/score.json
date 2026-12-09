@@ -1,0 +1,117 @@
+{
+  "case": "musical_keyboard",
+  "title": "Musical keyboard",
+  "round": 1,
+  "pipeline_revision": "v11",
+  "source": {
+    "sha256": "c551b92f160e89169c3d6e75efbfc2534bfdfb53e05c98660ad5b40a855ea94b"
+  },
+  "simulation_replay": {
+    "path": "genesis.mp4",
+    "sha256": "95749de75ce2e11bcf00969b4fc00e75d46eaf0ce2d956ebce9ed48cda8d5e41"
+  },
+  "model_profile": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "service_tier": "ultrafast"
+  },
+  "score": 86.3127,
+  "max_score": 100,
+  "unknown_credit": {
+    "strictly_below": 10,
+    "status": "passed",
+    "total_unknown_credit": 5.75,
+    "visual_unknown_credit": 5.75,
+    "physical_unknown_credit": 0.0
+  },
+  "visual": {
+    "status": "incomplete",
+    "score": 51.5067,
+    "max_score": 55,
+    "scored_round": 1,
+    "score_breakdown": {
+      "appearance": {
+        "score": 8.5,
+        "max_score": 10,
+        "deduction": 1.5,
+        "unknown_credit": 0.5
+      },
+      "object_correctness": {
+        "score": 28.8,
+        "max_score": 30,
+        "deduction": 1.2,
+        "unknown_credit": 5.25,
+        "lowest_objects": {
+          "keyboard": 28.0,
+          "looped_cord": 29.6
+        }
+      },
+      "layout": {
+        "score": 14.206692,
+        "max_score": 15,
+        "deduction": 0.7933,
+        "unknown_credit": 0,
+        "mask_iou": 0.9471,
+        "deduction_basis": "15 × (1 − foreground-mask IoU)"
+      }
+    },
+    "unknown_credit": 5.75,
+    "review_pending": false
+  },
+  "physics": {
+    "status": "scored",
+    "score": 34.806,
+    "max_score": 45,
+    "scored_round": 1,
+    "evidence_complete": false,
+    "score_breakdown": {
+      "collision_mesh": {
+        "label": "碰撞网格",
+        "known_score": 9.305552,
+        "unknown_credit": 0.0,
+        "known_deduction": 3.194448,
+        "score": 9.305552
+      },
+      "penetration_contact": {
+        "label": "穿模与接触",
+        "known_score": 6.25,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.0,
+        "score": 6.25
+      },
+      "joints_parameters": {
+        "label": "关节与物理参数",
+        "known_score": 6.25,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.0,
+        "score": 6.25
+      },
+      "reproduction": {
+        "label": "复现",
+        "known_score": 13.0,
+        "unknown_credit": 0.0,
+        "known_deduction": 7.0,
+        "score": 13.0
+      }
+    },
+    "known_score": 34.805552,
+    "unknown_credit": 0.0,
+    "known_deduction": 10.194448,
+    "unknown_evidence_origins": {},
+    "object_score": 21.806,
+    "reproduction_score": 13.0,
+    "reproduction_status": "failure",
+    "source_match": "mismatch"
+  },
+  "object_unknown_breakdown": {
+    "direct_stage_credit": 0.6,
+    "direct_correspondence_credit": 0.0,
+    "unlocked_known_stage_points": 4.65,
+    "lowest_object_selection_effect": 0.0,
+    "uncredited_lowest_object_ids": [
+      "looped_cord",
+      "keyboard"
+    ]
+  },
+  "observed_limitation": "The original video cycles from the outer keys toward the center and back. The simulation script sends six two-key press commands. Several measured keys stay near the 0.056 rad upper travel limit after the command returns to zero, so later strokes lack the expected depression and return. The four action-response segments earned 0/7. The stationary end state earned 8/8 and physical anomaly checks earned 5/5, for 13/20 in action reproduction. The 7-point loss is a confirmed deduction."
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "visual": {
+    "catalog": "catalog.json",
+    "review": "review.json",
+    "source_binding": "source-binding.json",
+    "candidate_binding": "candidate-binding.json",
+    "candidate_ids": [
+      "block"
+    ],
+    "reference_mask": "reference-mask.pgm",
+    "candidate_mask": "candidate-mask.pgm"
+  },
+  "physics": {
+    "quality": "physics.json"
+  }
+}

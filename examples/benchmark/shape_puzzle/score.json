@@ -1,0 +1,122 @@
+{
+  "case": "shape_puzzle",
+  "title": "Shape puzzle",
+  "round": 1,
+  "pipeline_revision": "v11",
+  "source": {
+    "sha256": "8c3ea187f5049dadf251eb57dfe3d8c411d099436b72ef58b1dc472c4874d3cb"
+  },
+  "simulation_replay": {
+    "path": "genesis.mp4",
+    "sha256": "67c2dcb6d15c603c6bdbfad4bf93419ccfb0a57845d33c997a6dd134915a0dbc"
+  },
+  "model_profile": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "service_tier": "ultrafast"
+  },
+  "score": 78.6865,
+  "max_score": 100,
+  "unknown_credit": {
+    "strictly_below": 10,
+    "status": "passed",
+    "total_unknown_credit": 7.38,
+    "visual_unknown_credit": 7.38,
+    "physical_unknown_credit": 0.0
+  },
+  "visual": {
+    "status": "incomplete",
+    "score": 44.9455,
+    "max_score": 55,
+    "scored_round": 1,
+    "score_breakdown": {
+      "appearance": {
+        "score": 7.5,
+        "max_score": 10,
+        "deduction": 2.5,
+        "unknown_credit": 0.5
+      },
+      "object_correctness": {
+        "score": 27.38,
+        "max_score": 30,
+        "deduction": 2.62,
+        "unknown_credit": 6.88,
+        "lowest_objects": {
+          "stand": 26.6,
+          "blue_corner": 27.3,
+          "red_held": 27.6,
+          "yellow_front": 27.7,
+          "yellow_rear": 27.7
+        }
+      },
+      "layout": {
+        "score": 10.065493,
+        "max_score": 15,
+        "deduction": 4.9345,
+        "unknown_credit": 0,
+        "mask_iou": 0.671,
+        "deduction_basis": "15 × (1 − foreground-mask IoU)"
+      }
+    },
+    "unknown_credit": 7.38,
+    "review_pending": false
+  },
+  "physics": {
+    "status": "scored",
+    "score": 33.741,
+    "max_score": 45,
+    "scored_round": 1,
+    "evidence_complete": false,
+    "score_breakdown": {
+      "collision_mesh": {
+        "label": "碰撞网格",
+        "known_score": 11.932191,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.567809,
+        "score": 11.932191
+      },
+      "penetration_contact": {
+        "label": "穿模与接触",
+        "known_score": 2.75,
+        "unknown_credit": 0.0,
+        "known_deduction": 3.5,
+        "score": 2.75
+      },
+      "joints_parameters": {
+        "label": "关节与物理参数",
+        "known_score": 6.25,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.0,
+        "score": 6.25
+      },
+      "reproduction": {
+        "label": "复现",
+        "known_score": 12.809091,
+        "unknown_credit": 0.0,
+        "known_deduction": 7.190909,
+        "score": 12.809091
+      }
+    },
+    "known_score": 33.741282,
+    "unknown_credit": 0.0,
+    "known_deduction": 11.258718,
+    "unknown_evidence_origins": {},
+    "object_score": 20.932,
+    "reproduction_score": 12.809,
+    "reproduction_status": "failure",
+    "source_match": "mismatch"
+  },
+  "object_unknown_breakdown": {
+    "direct_stage_credit": 0.58,
+    "direct_correspondence_credit": 0.0,
+    "unlocked_known_stage_points": 4.68,
+    "lowest_object_selection_effect": 1.62,
+    "uncredited_lowest_object_ids": [
+      "red_held",
+      "stand",
+      "red_square",
+      "blue_corner",
+      "yellow_front"
+    ]
+  }
+}

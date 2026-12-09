@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "real2sim-score"
+version = "0.1.1"
+description = "Evidence-based visual and physics scoring for Real2Sim reconstructions"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["jsonschema>=4", "numpy>=1.24", "Pillow>=9.1"]
+
+[project.scripts]
+real2sim-score = "real2sim_score.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

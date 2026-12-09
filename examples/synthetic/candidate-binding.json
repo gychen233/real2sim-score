@@ -1,0 +1,10 @@
+{
+  "evidence": [
+    {
+      "id": "initial_rgb",
+      "kind": "actual_initial_rgb",
+      "path": "candidate.ppm",
+      "sha256": "b0f31ad30415a704aba8d248d35193785ed6de0688ece37ddba40ecbd09e2857"
+    }
+  ]
+}

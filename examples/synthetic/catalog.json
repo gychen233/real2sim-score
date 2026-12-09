@@ -1,0 +1,11 @@
+{
+  "sample_video_sha256": "de6aa35c5d12855aba8911c282e01971b6aa8105c1ec0ff7f00aa38bb3c1eb5f",
+  "expected_object_count": 1,
+  "objects": [
+    {
+      "id": "ref_block",
+      "name": "Red block",
+      "evidence": "Synthetic source frame 0."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "case": "wire_basket",
+  "title": "Wire basket",
+  "round": 1,
+  "pipeline_revision": "v11",
+  "source": {
+    "sha256": "0b3bf5e2370511e573a6d95c5ffdd603de41b18b43f731834e6877a1cb77c158"
+  },
+  "simulation_replay": {
+    "path": "genesis.mp4",
+    "sha256": "4e5a25ece5b8dc3b0735ff2fe280a76f10b977deda14f95fc254287eb509497a"
+  },
+  "model_profile": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "service_tier": "ultrafast"
+  },
+  "score": 74.7511,
+  "max_score": 100,
+  "unknown_credit": {
+    "strictly_below": 10,
+    "status": "passed",
+    "total_unknown_credit": 1.08,
+    "visual_unknown_credit": 1.08,
+    "physical_unknown_credit": 0.0
+  },
+  "visual": {
+    "status": "incomplete",
+    "score": 43.0881,
+    "max_score": 55,
+    "scored_round": 1,
+    "score_breakdown": {
+      "appearance": {
+        "score": 7.4,
+        "max_score": 10,
+        "deduction": 2.6,
+        "unknown_credit": 0.7
+      },
+      "object_correctness": {
+        "score": 26.26,
+        "max_score": 30,
+        "deduction": 3.74,
+        "unknown_credit": 0.38,
+        "lowest_objects": {
+          "rack": 18.5,
+          "green_fork": 27.9,
+          "green_knife": 27.9,
+          "yellow_knife": 28.2,
+          "blue_knife": 28.8
+        }
+      },
+      "layout": {
+        "score": 9.428066,
+        "max_score": 15,
+        "deduction": 5.5719,
+        "unknown_credit": 0,
+        "mask_iou": 0.6285,
+        "deduction_basis": "15 × (1 − foreground-mask IoU)"
+      }
+    },
+    "unknown_credit": 1.08,
+    "review_pending": false
+  },
+  "physics": {
+    "status": "scored",
+    "score": 31.663,
+    "max_score": 45,
+    "scored_round": 1,
+    "evidence_complete": false,
+    "score_breakdown": {
+      "collision_mesh": {
+        "label": "碰撞网格",
+        "known_score": 7.095884,
+        "unknown_credit": 0.0,
+        "known_deduction": 4.904116,
+        "score": 7.095884
+      },
+      "penetration_contact": {
+        "label": "穿模与接触",
+        "known_score": 1.9,
+        "unknown_credit": 0.0,
+        "known_deduction": 4.1,
+        "score": 1.9
+      },
+      "joints_parameters": {
+        "label": "关节与物理参数",
+        "known_score": 6.0,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.0,
+        "score": 6.0
+      },
+      "cavity_clearance": {
+        "label": "空腔、开口与间隙",
+        "known_score": 1.0,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.0,
+        "score": 1.0
+      },
+      "reproduction": {
+        "label": "复现",
+        "known_score": 15.666667,
+        "unknown_credit": 0.0,
+        "known_deduction": 4.333333,
+        "score": 15.666667
+      }
+    },
+    "known_score": 31.662551,
+    "unknown_credit": 0.0,
+    "known_deduction": 13.337449,
+    "unknown_evidence_origins": {},
+    "object_score": 15.996,
+    "reproduction_score": 15.667,
+    "reproduction_status": "failure",
+    "source_match": "mismatch"
+  },
+  "object_unknown_breakdown": {
+    "direct_stage_credit": 0.38,
+    "direct_correspondence_credit": 0.0,
+    "unlocked_known_stage_points": 0.0,
+    "lowest_object_selection_effect": 0.0,
+    "uncredited_lowest_object_ids": [
+      "rack",
+      "green_knife",
+      "green_fork",
+      "yellow_knife",
+      "blue_knife"
+    ]
+  }
+}

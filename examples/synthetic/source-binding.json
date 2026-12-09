@@ -1,0 +1,13 @@
+{
+  "source_video_sha256": "de6aa35c5d12855aba8911c282e01971b6aa8105c1ec0ff7f00aa38bb3c1eb5f",
+  "frames": [
+    {
+      "ordered_image_index_zero_based": 0,
+      "raw_video_frame_index": 0,
+      "image": {
+        "path": "source.ppm",
+        "sha256": "bca2ca74957d73e5f91bb5eff5504b6c10fed066e2b9ababf667cf07ac4e0436"
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "case": "scattered_objects",
+  "title": "Scattered objects",
+  "round": 1,
+  "pipeline_revision": "v12",
+  "source": {
+    "sha256": "0cec0a73de6571682e83e6cb08538973efffc645565047202ab2facae7bcefee"
+  },
+  "simulation_replay": {
+    "path": "genesis.mp4",
+    "sha256": "bfa270babbfcde0846dc30ec508fb5c711f1b3fe71dd1146fa287d377e07344d"
+  },
+  "model_profile": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "service_tier": "ultrafast"
+  },
+  "score": 82.0574,
+  "max_score": 100,
+  "unknown_credit": {
+    "strictly_below": 10,
+    "status": "passed",
+    "total_unknown_credit": 0.98,
+    "visual_unknown_credit": 0.98,
+    "physical_unknown_credit": 0.0
+  },
+  "visual": {
+    "status": "incomplete",
+    "score": 49.1134,
+    "max_score": 55,
+    "scored_round": 1,
+    "score_breakdown": {
+      "appearance": {
+        "score": 8.2,
+        "max_score": 10,
+        "deduction": 1.8,
+        "unknown_credit": 0.6
+      },
+      "object_correctness": {
+        "score": 27.98,
+        "max_score": 30,
+        "deduction": 2.02,
+        "unknown_credit": 0.38,
+        "lowest_objects": {
+          "duck_pink": 27.8,
+          "duck_purple": 27.9,
+          "marker_diagonal": 27.9,
+          "duck_green_hat": 28.1,
+          "box_b": 28.2
+        }
+      },
+      "layout": {
+        "score": 12.933397,
+        "max_score": 15,
+        "deduction": 2.0666,
+        "unknown_credit": 0,
+        "mask_iou": 0.8622,
+        "deduction_basis": "15 × (1 − foreground-mask IoU)"
+      }
+    },
+    "unknown_credit": 0.98,
+    "review_pending": false
+  },
+  "physics": {
+    "status": "scored",
+    "score": 32.944,
+    "max_score": 45,
+    "scored_round": 1,
+    "evidence_complete": false,
+    "score_breakdown": {
+      "collision_mesh": {
+        "label": "碰撞网格",
+        "known_score": 9.291504,
+        "unknown_credit": 0.0,
+        "known_deduction": 3.208496,
+        "score": 9.291504
+      },
+      "penetration_contact": {
+        "label": "穿模与接触",
+        "known_score": 2.0,
+        "unknown_credit": 0.0,
+        "known_deduction": 4.25,
+        "score": 2.0
+      },
+      "joints_parameters": {
+        "label": "关节与物理参数",
+        "known_score": 6.25,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.0,
+        "score": 6.25
+      },
+      "reproduction": {
+        "label": "复现",
+        "known_score": 15.402381,
+        "unknown_credit": 0.0,
+        "known_deduction": 4.597619,
+        "score": 15.402381
+      }
+    },
+    "known_score": 32.943885,
+    "unknown_credit": 0.0,
+    "known_deduction": 12.056115,
+    "unknown_evidence_origins": {},
+    "object_score": 17.542,
+    "reproduction_score": 15.402,
+    "reproduction_status": "failure",
+    "source_match": "mismatch"
+  },
+  "object_unknown_breakdown": {
+    "direct_stage_credit": 0.3,
+    "direct_correspondence_credit": 0.0,
+    "unlocked_known_stage_points": 0.0,
+    "lowest_object_selection_effect": 0.08,
+    "uncredited_lowest_object_ids": [
+      "duck_green_hat",
+      "duck_purple",
+      "marker_diagonal",
+      "duck_pink",
+      "marker_rear"
+    ]
+  }
+}

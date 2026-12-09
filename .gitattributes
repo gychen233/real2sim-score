@@ -1,0 +1,3 @@
+examples/**/*.ppm -text
+examples/**/*.pgm -text
+examples/**/*.mp4 binary

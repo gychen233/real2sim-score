@@ -1,0 +1,67 @@
+{
+  "objects": [
+    {
+      "expected_id": "ref_block",
+      "reconstructed_ids": [
+        "block"
+      ],
+      "missing_or_obviously_wrong": false,
+      "coarse_score": 9.7,
+      "fine_score": 10,
+      "texture_score": 8,
+      "coarse_defects": [],
+      "coarse_reason": "The primary shape agrees.",
+      "fine_reason": "No confirmed difference in the primary geometry.",
+      "texture_reason": "The rendered red is muted.",
+      "three_dimensional_evidence": "For this synthetic fixture the object is a plain cuboid.",
+      "inferred_hidden_structure_assessment": "A solid cuboid was defined in the fixture.",
+      "uncertainties": "",
+      "correspondence_status": "matched",
+      "unknown_stage_points": {
+        "coarse": 0,
+        "fine": 0,
+        "texture": 0
+      },
+      "unknown_stage_reasons": {
+        "coarse": "",
+        "fine": "",
+        "texture": ""
+      }
+    }
+  ],
+  "spurious_reconstructed_ids": [],
+  "unknown_unmatched_reconstructed_ids": [],
+  "unmatched_judgments": [],
+  "catalog_concerns": "",
+  "scene_consistency_reason": "One corresponding block.",
+  "appearance": {
+    "protocol_version": "appearance_multiframe_v1",
+    "known_score": 8,
+    "unknown_points": 1,
+    "source_frame_ordinals": [
+      0
+    ],
+    "source_observations": [
+      {
+        "ordinal": 0,
+        "raw_video_frame_index": 0,
+        "reference_ids": [
+          "ref_block"
+        ],
+        "observed_appearance": "Red face.",
+        "lighting_pose_or_transmission_explanation": "Uniform synthetic lighting."
+      }
+    ],
+    "candidate_evidence_ids": [
+      "initial_rgb"
+    ],
+    "intrinsic_appearance_reason": "Muted red.",
+    "lighting_variation_reason": "Uniform synthetic lighting.",
+    "known_error_notes": [
+      "Red is muted."
+    ],
+    "secondary_unknowns": [
+      "Unseen face color."
+    ]
+  }
+}

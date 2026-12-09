@@ -1,0 +1,135 @@
+{
+  "version": 5,
+  "objects": [
+    {
+      "body": "block",
+      "dimensions": {
+        "collision_mesh": {
+          "checks": [
+            {
+              "check": "enabled_collision_bounds",
+              "weight": 3,
+              "status": "pass",
+              "earned": 3,
+              "evidence": null
+            },
+            {
+              "check": "collision_triangles",
+              "weight": 3,
+              "status": "pass",
+              "earned": 3,
+              "evidence": null
+            },
+            {
+              "check": "collision_visual_local_bounds",
+              "weight": 4,
+              "status": "pass",
+              "earned": 4,
+              "evidence": null
+            }
+          ]
+        },
+        "cavity_clearance": {
+          "checks": [
+            {
+              "check": "cavity_entry",
+              "weight": 2,
+              "status": "not_applicable",
+              "earned": 0,
+              "evidence": null
+            },
+            {
+              "check": "cavity_blocking",
+              "weight": 1,
+              "status": "not_applicable",
+              "earned": 0,
+              "evidence": null
+            },
+            {
+              "check": "cavity_support",
+              "weight": 2,
+              "status": "not_applicable",
+              "earned": 0,
+              "evidence": null
+            }
+          ]
+        },
+        "penetration_contact": {
+          "checks": [
+            {
+              "check": "pair_depth",
+              "weight": 2,
+              "status": "unverified",
+              "earned": 2,
+              "evidence": null
+            },
+            {
+              "check": "active_surface_barrier",
+              "weight": 1,
+              "status": "unverified",
+              "earned": 1,
+              "evidence": null
+            },
+            {
+              "check": "persistent_penetration",
+              "weight": 1,
+              "status": "unverified",
+              "earned": 1,
+              "evidence": null
+            },
+            {
+              "check": "visible_intersection",
+              "weight": 1,
+              "status": "unverified",
+              "earned": 1,
+              "evidence": null
+            }
+          ]
+        },
+        "joints_parameters": {
+          "checks": [
+            {
+              "check": "mass_inertia_sanity",
+              "weight": 2,
+              "status": "pass",
+              "earned": 2,
+              "evidence": null
+            },
+            {
+              "check": "friction_sanity",
+              "weight": 1,
+              "status": "pass",
+              "earned": 1,
+              "evidence": null
+            },
+            {
+              "check": "joint_axis_parameters_and_limits",
+              "weight": 2,
+              "status": "not_applicable",
+              "earned": 0,
+              "evidence": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "behavior_review": {
+    "behavior_response": [
+      {
+        "index": 0,
+        "verdict": "matched",
+        "metrics": [],
+        "note": "The block translated."
+      }
+    ],
+    "outcome_state": [
+      {
+        "index": 1,
+        "verdict": "mismatch",
+        "metrics": [],
+        "note": "The final pose differs."
+      }
+    ]
+  }
+}

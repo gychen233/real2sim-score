@@ -1,0 +1,122 @@
+{
+  "case": "watercolors",
+  "title": "Watercolors",
+  "round": 1,
+  "pipeline_revision": "v12",
+  "source": {
+    "sha256": "fdc696b6b5e5de7214199ecb6d269d77a29e23055651b4f9dfb384ef09b81973"
+  },
+  "simulation_replay": {
+    "path": "genesis.mp4",
+    "sha256": "0744247da03af39c0598286687f9015f175f56a76e3e9f232b83c9c8b8bc7fbc"
+  },
+  "model_profile": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "service_tier": "ultrafast"
+  },
+  "score": 87.9027,
+  "max_score": 100,
+  "unknown_credit": {
+    "strictly_below": 10,
+    "status": "passed",
+    "total_unknown_credit": 0.91,
+    "visual_unknown_credit": 0.91,
+    "physical_unknown_credit": 0.0
+  },
+  "visual": {
+    "status": "incomplete",
+    "score": 50.5317,
+    "max_score": 55,
+    "scored_round": 1,
+    "score_breakdown": {
+      "appearance": {
+        "score": 8.75,
+        "max_score": 10,
+        "deduction": 1.25,
+        "unknown_credit": 0.55
+      },
+      "object_correctness": {
+        "score": 28.61,
+        "max_score": 30,
+        "deduction": 1.39,
+        "unknown_credit": 0.36,
+        "lowest_objects": {
+          "painted_sheet": 28.2,
+          "wipe": 28.3,
+          "clear_tool": 28.5,
+          "palette": 28.7,
+          "cup": 29.35
+        }
+      },
+      "layout": {
+        "score": 13.171672,
+        "max_score": 15,
+        "deduction": 1.8283,
+        "unknown_credit": 0,
+        "mask_iou": 0.8781,
+        "deduction_basis": "15 × (1 − foreground-mask IoU)"
+      }
+    },
+    "unknown_credit": 0.91,
+    "review_pending": false
+  },
+  "physics": {
+    "status": "scored",
+    "score": 37.371,
+    "max_score": 45,
+    "scored_round": 1,
+    "evidence_complete": true,
+    "score_breakdown": {
+      "collision_mesh": {
+        "label": "碰撞网格",
+        "known_score": 6.871129,
+        "unknown_credit": 0.0,
+        "known_deduction": 5.628871,
+        "score": 6.871129
+      },
+      "penetration_contact": {
+        "label": "穿模与接触",
+        "known_score": 6.25,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.0,
+        "score": 6.25
+      },
+      "joints_parameters": {
+        "label": "关节与物理参数",
+        "known_score": 6.25,
+        "unknown_credit": 0.0,
+        "known_deduction": 0.0,
+        "score": 6.25
+      },
+      "reproduction": {
+        "label": "复现",
+        "known_score": 18.0,
+        "unknown_credit": 0.0,
+        "known_deduction": 2.0,
+        "score": 18.0
+      }
+    },
+    "known_score": 37.371129,
+    "unknown_credit": 0.0,
+    "known_deduction": 7.628871,
+    "unknown_evidence_origins": {},
+    "object_score": 19.371,
+    "reproduction_score": 18.0,
+    "reproduction_status": "failure",
+    "source_match": "mismatch"
+  },
+  "object_unknown_breakdown": {
+    "direct_stage_credit": 0.36,
+    "direct_correspondence_credit": 0.0,
+    "unlocked_known_stage_points": 0.0,
+    "lowest_object_selection_effect": 0.0,
+    "uncredited_lowest_object_ids": [
+      "clear_tool",
+      "wipe",
+      "painted_sheet",
+      "palette",
+      "cup"
+    ]
+  }
+}
